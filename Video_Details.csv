@@ -1,0 +1,499 @@
+﻿video_id,publishedAt,channelId,title,description,thumbnails,channelTitle,tags,categoryId,liveBroadcastContent,defaultAudioLanguage,duration,dimension,definition,caption,licensedContent,contentRating,projection,viewCount,likeCount,favoriteCount,commentCount,topic
+h0e2HAPTGF4,2017-05-19T14:22:40Z,UCEBb1b_L6zDS3xTUrIALZOw,11. Introduction to Machine Learning,"MIT 6.0002 Introduction to Computational Thinking and Data Science, Fall 2016
+View the complete course: http://ocw.mit.edu/6-0002F16
+Instructor: Eric Grimson
+
+In this lecture, Prof. Grimson introduces machine learning and shows examples of supervised learning using feature vectors.
+
+License: Creative Commons BY-NC-SA
+More information at http://ocw.mit.edu/terms
+More courses at http://ocw.mit.edu","{'default': {'url': 'https://i.ytimg.com/vi/h0e2HAPTGF4/default.jpg', 'width': 120, 'height': 90}, 'medium': {'url': 'https://i.ytimg.com/vi/h0e2HAPTGF4/mqdefault.jpg', 'width': 320, 'height': 180}, 'high': {'url': 'https://i.ytimg.com/vi/h0e2HAPTGF4/hqdefault.jpg', 'width': 480, 'height': 360}, 'standard': {'url': 'https://i.ytimg.com/vi/h0e2HAPTGF4/sddefault.jpg', 'width': 640, 'height': 480}, 'maxres': {'url': 'https://i.ytimg.com/vi/h0e2HAPTGF4/maxresdefault.jpg', 'width': 1280, 'height': 720}}",MIT OpenCourseWare,"machine learning,classification method,Minkowski metric,supervised learning,computer modelling,signal-to-noise,feature vectors,classification model,regression model",27,none,en,PT51M31S,2d,hd,true,True,{},rectangular,1705433,24360,0,454,machine learning
+1O_BenficgE,2022-05-23T16:00:00Z,UC_lePY0Lm0E2-_IkYUWpI5A,Predict The Stock Market With Machine Learning And Python,"In this tutorial, we'll learn how to predict tomorrow's S&P 500 index price using historical data. We'll also learn how to avoid common issues that make most stock price models overfit in the real world.
+
+We'll start by downloading S&P 500 prices using a package called yfinance.  Then, we'll clean up the data with pandas, and get it ready for machine learning.  
+
+We'll train a random forest model and make predictions using backtesting.  Then, we'll improve the model by adding predictors.  We'll end with next steps you can use to improve the model on your own.
+
+You can find an overview of the project and the code here - https://github.com/dataquestio/project-walkthroughs/tree/master/sp_500 .
+
+If you enjoyed this tutorial, check out this link https://bit.ly/3O8MDef for free courses that will help you master data skills.
+
+Chapters
+
+00:00 - Introduction
+01:28 - Downloading S&P 500 price data
+03:30 - Cleaning and visualizing our stock market data
+04:29 - Setting up our target for machine learning
+08:19 - Training an initial machine learning model
+17:01 - Building a backtesting system
+23:05 - Adding additional predictors to our model
+28:45 - Improving our model
+33:37 - Summary and next steps with the model
+
+---------------------------------
+Join 1M+ Dataquest learners today!
+Master data skills and change your life. 
+Sign up for free: https://bit.ly/3O8MDef","{'default': {'url': 'https://i.ytimg.com/vi/1O_BenficgE/default.jpg', 'width': 120, 'height': 90}, 'medium': {'url': 'https://i.ytimg.com/vi/1O_BenficgE/mqdefault.jpg', 'width': 320, 'height': 180}, 'high': {'url': 'https://i.ytimg.com/vi/1O_BenficgE/hqdefault.jpg', 'width': 480, 'height': 360}, 'standard': {'url': 'https://i.ytimg.com/vi/1O_BenficgE/sddefault.jpg', 'width': 640, 'height': 480}, 'maxres': {'url': 'https://i.ytimg.com/vi/1O_BenficgE/maxresdefault.jpg', 'width': 1280, 'height': 720}}",Dataquest,,27,none,en,PT35M55S,2d,hd,false,True,{},rectangular,764578,17212,0,504,machine learning
+vV12dGe_Fho,2022-07-05T14:43:02Z,UCxladMszXan-jfgzyeIMyvw,Time Series Forecasting with XGBoost - Use python and machine learning to predict energy consumption,"In this video tutorial we walk through a time series forecasting example in python using a machine learning model XGBoost to predict energy consumption with python. We walk through this project in a kaggle notebook (linke below) that you can copy and explore while watching.
+
+Notebook used in this video: https://www.kaggle.com/code/robikscube/time-series-forecasting-with-machine-learning-yt
+
+Timeline:
+00:00 Intro 
+03:15 Data prep
+08:24 Feature creation
+12:05 Model
+15:35 Feature Importance
+17:33 Forecast
+
+Follow me on twitch for live coding streams: https://www.twitch.tv/medallionstallion_
+
+My other videos:
+
+Speed Up Your Pandas Code: https://www.youtube.com/watch?v=SAFmrTnEHLg
+Speed up Pandas Code: https://www.youtube.com/watch?v=SAFmrTnEHLg
+Intro to Pandas video: https://www.youtube.com/watch?v=_Eb0utIRdkw
+Exploratory Data Analysis Video: https://www.youtube.com/watch?v=xi0vhXFPegw
+
+Working with Audio data in Python: https://www.youtube.com/watch?v=ZqpSb5p1xQo
+Efficient Pandas Dataframes: https://www.youtube.com/watch?v=u4_c2LDi4b8
+
+* Youtube: https://youtube.com/@robmulla?sub_confirmation=1
+* Discord: https://discord.gg/HZszek7DQc
+* Twitch: https://www.twitch.tv/medallionstallion_
+* Twitter: https://twitter.com/Rob_Mulla
+* Kaggle: https://www.kaggle.com/robikscube
+
+#xgboost  #python #machinelearning","{'default': {'url': 'https://i.ytimg.com/vi/vV12dGe_Fho/default.jpg', 'width': 120, 'height': 90}, 'medium': {'url': 'https://i.ytimg.com/vi/vV12dGe_Fho/mqdefault.jpg', 'width': 320, 'height': 180}, 'high': {'url': 'https://i.ytimg.com/vi/vV12dGe_Fho/hqdefault.jpg', 'width': 480, 'height': 360}, 'standard': {'url': 'https://i.ytimg.com/vi/vV12dGe_Fho/sddefault.jpg', 'width': 640, 'height': 480}, 'maxres': {'url': 'https://i.ytimg.com/vi/vV12dGe_Fho/maxresdefault.jpg', 'width': 1280, 'height': 720}}",Rob Mulla,"time series forecasting,machine learning,data science,time series analysis,xgboost time series forecasting python,xgboost python,rob mulla,time series forecasting machine learning,time series forecasting python machine learning,time series analysis and forecasting,time series forecasting python project,xgboost python time series,xgboost python regression,lightgbm forecasting,xgboost feature importance,feature engineering python,pandas time series",27,none,en-US,PT23M9S,2d,hd,true,True,{},rectangular,484705,14589,0,441,machine learning
+z18nw4adsx4,2022-12-27T12:24:36Z,UCh8IuVJvRdporrHi-I9H7Vw,10 ML algorithms in 45 minutes | machine learning algorithms for data science | machine learning,"10 ML algorithms in 45 minutes | machine learning algorithms for data science | machine learning 
+#machinelearning #datascience 
+
+Hello ,
+My name is Aman and I am a Data Scientist.
+
+All amazing data science courses at most affordable price here: https://www.unfolddatascience.com
+
+Please find link for all algorithms in detail:
+Linear regression : https://www.youtube.com/watch?v=rz6d5lAQhXg&t=945s
+Logistic Regression : https://www.youtube.com/watch?v=vpjYsVKj_Y0&t=461s
+Ensemble models : https://www.youtube.com/watch?v=fuO6QXAo-5M&list=PLmPJQXJiMoUWfMvIqAn0VI_LHlw4AmVrb
+SVM : https://www.youtube.com/watch?v=VB_OcBYh3bw
+Kmeans : https://www.youtube.com/watch?v=m9UxVdXVYMs&t=713s
+Recommendation engine : https://www.youtube.com/watch?v=juqpTaieIkA&list=PLmPJQXJiMoUWZeVfB5fle6dwyySg7xLMq
+
+
+Topics for the video:
+10 ML algorithms in 45 minutes
+machine learning algorithms for data science
+machine learning algorithm interview question and answers
+machine learning algorithm in hindi
+machine learning algorithm mathematics
+machine learning all topics
+machine learning algorithm telugu
+machine learning algorithm projects
+
+About Unfold Data science: This channel is to help people understand basics of data science through simple examples in easy way. Anybody without having prior knowledge of computer programming or statistics or machine learning and artificial intelligence can get an understanding of data science at high level through this channel. The videos uploaded will not be very technical in nature and hence it can be easily grasped by viewers from different background as well.
+
+Book recommendation for Data Science:
+
+Category 1 - Must Read For Every Data Scientist:
+
+The Elements of Statistical Learning by Trevor Hastie - https://amzn.to/37wMo9H
+
+Python Data Science Handbook - https://amzn.to/31UCScm
+
+Business Statistics By Ken Black - https://amzn.to/2LObAA5
+
+Hands-On Machine Learning with Scikit Learn, Keras, and TensorFlow by Aurelien Geron - https://amzn.to/3gV8sO9
+
+
+Ctaegory 2 - Overall Data Science:
+
+The Art of Data Science By Roger D. Peng - https://amzn.to/2KD75aD
+
+Predictive Analytics By By Eric Siegel - https://amzn.to/3nsQftV
+
+Data Science for Business By Foster Provost - https://amzn.to/3ajN8QZ
+
+
+Category 3 - Statistics and Mathematics:
+
+Naked Statistics By Charles Wheelan - https://amzn.to/3gXLdmp
+
+Practical Statistics for Data Scientist By Peter Bruce - https://amzn.to/37wL9Y5
+
+
+Category 4 - Machine Learning:
+
+Introduction to machine learning by Andreas C Muller - https://amzn.to/3oZ3X7T
+
+The Hundred Page Machine Learning Book by Andriy Burkov - https://amzn.to/3pdqCxJ
+
+
+Category 5 - Programming:
+
+The Pragmatic Programmer by David Thomas - https://amzn.to/2WqWXVj
+
+Clean Code by Robert C. Martin - https://amzn.to/3oYOdlt
+
+My Studio Setup:
+
+My Camera : https://amzn.to/3mwXI9I
+
+My Mic : https://amzn.to/34phfD0
+
+My Tripod : https://amzn.to/3r4HeJA
+
+My Ring Light : https://amzn.to/3gZz00F
+
+Join Facebook group : 
+https://www.facebook.com/groups/410222213093826/?ref=bookmarks
+
+Follow on medium : https://medium.com/@amanrai77
+
+Follow on quora: https://www.quora.com/profile/Aman-Kumar-601
+
+Follow on twitter : @unfoldds
+
+Get connected on LinkedIn : https://www.linkedin.com/in/aman-kumar-b4881440/
+
+Follow on Instagram : unfolddatascience
+
+Watch Introduction to Data Science full playlist here : https://www.youtube.com/watch?v=Zkyog5u1OGw&list=PLmPJQXJiMoUWXbjyedFTmXPzzoeMJV4fe
+
+Watch python for data science playlist here:
+https://www.youtube.com/watch?v=NTZkMI5tuh8&list=PLmPJQXJiMoUWtuekopnh4BhTFkDBvmhnC
+
+Watch statistics and mathematics playlist here : 
+https://www.youtube.com/watch?v=iZ2r7aIwMbc&list=PLmPJQXJiMoUU52xCfjyoGRfoLCHKFtDxX
+
+Watch End to End Implementation of a simple machine learning model in Python here:  
+https://www.youtube.com/watch?v=8PFt4Jin7B0&list=PLmPJQXJiMoUWKj26qv_Pw5Aofxncu84JB
+
+Learn Ensemble Model, Bagging and Boosting here:
+https://www.youtube.com/watch?v=fuO6QXAo-5M&list=PLmPJQXJiMoUWfMvIqAn0VI_LHlw4AmVrb
+
+Build Career in Data Science Playlist:
+https://www.youtube.com/watch?v=9pytkbvF8AU&list=PLmPJQXJiMoUWoG8fRUXPRcZec9LgdHmCL
+
+Artificial Neural Network and Deep Learning Playlist:
+https://www.youtube.com/watch?v=2-Cg_1FtHk8&list=PLmPJQXJiMoUVvvzXCBKSt0aA8A5NlryjV
+
+Natural langugae Processing playlist:
+https://www.youtube.com/watch?v=cs049uQWbpg&list=PLmPJQXJiMoUUSqSV7jcqGiiypGmQ_ogtb
+
+Understanding and building recommendation system:
+https://www.youtube.com/watch?v=juqpTaieIkA&list=PLmPJQXJiMoUWZeVfB5fle6dwyySg7xLMq
+
+Access all my codes here:
+https://drive.google.com/drive/folders/1XdPbyAc9iWml0fPPNX91Yq3BRwkZAG2M
+
+Have a different question for me? Ask me here : https://docs.google.com/forms/d/1ccglokA_FicF3AirR-xllXauKZrzmngJoUptza1tPRE/edit
+
+My Music: https://www.bensound.com/royalty-free-music","{'default': {'url': 'https://i.ytimg.com/vi/z18nw4adsx4/default.jpg', 'width': 120, 'height': 90}, 'medium': {'url': 'https://i.ytimg.com/vi/z18nw4adsx4/mqdefault.jpg', 'width': 320, 'height': 180}, 'high': {'url': 'https://i.ytimg.com/vi/z18nw4adsx4/hqdefault.jpg', 'width': 480, 'height': 360}, 'standard': {'url': 'https://i.ytimg.com/vi/z18nw4adsx4/sddefault.jpg', 'width': 640, 'height': 480}, 'maxres': {'url': 'https://i.ytimg.com/vi/z18nw4adsx4/maxresdefault.jpg', 'width': 1280, 'height': 720}}",Unfold Data Science,"10 ML algorithms in 45 minutes,machine learning algorithms for data science,machine learning algorithm interview question and answers,machine learning algorithm in hindi,machine learning algorithm mathematics,machine learning all topics,machine learning algorithm telugu,machine learning algorithm projects,machine learning algorithmic trading,machine learning algorithm in,machine learning algorithm in tamil,ml algorithms interview questions,ml algorithm hindi",27,none,,PT46M18S,2d,hd,false,True,{},rectangular,364232,9636,0,234,machine learning
+TPMlZxRRaBQ,2019-01-29T17:38:12Z,UC8butISFwT-Wl7EV0hUK0BQ,Tableau for Data Science and Data Visualization - Crash Course Tutorial,"Learn to use Tableau to produce high quality, interactive data visualizations!
+
+Tableau can help you see and understand your data. Connect to almost any database, drag and drop to create visualizations, and share with a click.
+
+🔗Tableau Public: https://public.tableau.com/en-us/s/
+
+🔗Kaggle dataset: https://www.kaggle.com/c/titanic/data
+
+Find more data science information: https://www.velocityanalytics.io/
+
+Tutorial from Velocity Consulting. Check out their YouTube channel: https://www.youtube.com/channel/UCjWUocSV-slQnC64nQ1vVhQ
+
+--
+
+Learn to code for free and get a developer job: https://www.freecodecamp.org
+
+Read hundreds of articles on programming: https://medium.freecodecamp.org 
+
+❤️ Support for this channel comes from our friends at Scrimba – the coding platform that's reinvented interactive learning: https://scrimba.com/freecodecamp","{'default': {'url': 'https://i.ytimg.com/vi/TPMlZxRRaBQ/default.jpg', 'width': 120, 'height': 90}, 'medium': {'url': 'https://i.ytimg.com/vi/TPMlZxRRaBQ/mqdefault.jpg', 'width': 320, 'height': 180}, 'high': {'url': 'https://i.ytimg.com/vi/TPMlZxRRaBQ/hqdefault.jpg', 'width': 480, 'height': 360}, 'standard': {'url': 'https://i.ytimg.com/vi/TPMlZxRRaBQ/sddefault.jpg', 'width': 640, 'height': 480}, 'maxres': {'url': 'https://i.ytimg.com/vi/TPMlZxRRaBQ/maxresdefault.jpg', 'width': 1280, 'height': 720}}",freeCodeCamp.org,"tableau training for beginners,tableau tutorial,tableau dashboard,business intelligence tools,tableau training,data visualization tools,tableau desktop,tableau excel,tableau certification,tableau online,what is tableau,data vizualisation software,tableau reporting,business intelligence and analytics,tableau dashboard example,tableau example,tableau vizualisation,tableau course",27,none,,PT28M42S,2d,hd,false,True,{},rectangular,889489,13084,0,221,Data science
+C1lhuz6pZC0,2017-05-19T15:55:26Z,UCEBb1b_L6zDS3xTUrIALZOw,"1. Introduction, Optimization Problems (MIT 6.0002 Intro to Computational Thinking and Data Science)","MIT 6.0002 Introduction to Computational Thinking and Data Science, Fall 2016
+View the complete course: http://ocw.mit.edu/6-0002F16
+Instructor: John Guttag
+
+Prof. Guttag provides an overview of the course and discusses how we use computational models to understand the world in which we live, in particular he discusses the knapsack problem and greedy algoriths.
+
+License: Creative Commons BY-NC-SA
+More information at http://ocw.mit.edu/terms
+More courses at http://ocw.mit.edu","{'default': {'url': 'https://i.ytimg.com/vi/C1lhuz6pZC0/default.jpg', 'width': 120, 'height': 90}, 'medium': {'url': 'https://i.ytimg.com/vi/C1lhuz6pZC0/mqdefault.jpg', 'width': 320, 'height': 180}, 'high': {'url': 'https://i.ytimg.com/vi/C1lhuz6pZC0/hqdefault.jpg', 'width': 480, 'height': 360}, 'standard': {'url': 'https://i.ytimg.com/vi/C1lhuz6pZC0/sddefault.jpg', 'width': 640, 'height': 480}, 'maxres': {'url': 'https://i.ytimg.com/vi/C1lhuz6pZC0/maxresdefault.jpg', 'width': 1280, 'height': 720}}",MIT OpenCourseWare,"optimization,python,knapsack problem,brute force algorithm,greedy algorithm,weights,models,computational thinking,data science",27,none,en,PT40M57S,2d,hd,true,True,{},rectangular,580566,6906,0,189,Data science
+KxryzSO1Fjs,2018-04-17T14:27:49Z,UCsvqVGtbbyHaMoevxPAq9Fg,What is Data Science? | Introduction to Data Science | Data Science for Beginners | Simplilearn,"🔥Data Scientist Masters Program (Discount Code - YTBE15) - https://www.simplilearn.com/big-data-and-analytics/senior-data-scientist-masters-program-training?utm_campaign=KxryzSO1Fjs&utm_medium=DescriptionFirstFold&utm_source=Youtube
+🔥IITK - Professional Certificate Course in Data Science (India Only) - https://www.simplilearn.com/iitk-professional-certificate-course-data-science?utm_campaign=KxryzSO1Fjs&utm_medium=DescriptionFirstFold&utm_source=Youtube
+🔥Caltech Post Graduate Program in Data Science  - https://www.simplilearn.com/post-graduate-program-data-science?utm_campaign=KxryzSO1Fjs&utm_medium=DescriptionFirstFold&utm_source=Youtube
+🔥Data Scientist Masters Program (Discount Code - YTBE15) - https://www.simplilearn.com/big-data-and-analytics/senior-data-scientist-masters-program-training?utm_campaign=KxryzSO1Fjs&utm_medium=DescriptionFirstFold&utm_source=Youtube
+This Data Science tutorial will help you in understanding what is Data Science, why we need Data Science, the prerequisites for learning Data Science, what a Data Scientist does, the Data Science lifecycle with an example, and career opportunities in the Data Science domain. You will also learn the differences between Data Science and Business intelligence. The role of a data scientist is one of the sexiest jobs of the century. Every day, companies are looking out for more and more skilled data scientists and studies show that there is expected to be a continued shortfall in qualified candidates to fill the roles. So, let us dive deep into Data Science and understand what is Data Science all about.
+
+
+This Data Science tutorial for beginners will cover the following topics:
+Start (0:00)
+1. Need for Data Science? ( 00:50 )
+2. What is Data Science? ( 05:55 )
+3. Data Science vs Business intelligence ( 11:44 )
+4. Prerequisites for learning Data Science ( 16:36 )
+5. What does a Data scientist do? ( 24:31 )
+6. Data Science life cycle with use case ( 30:17 )
+7. Demand for Data scientists ( 47:17 )
+
+To learn more about Data Science, subscribe to our YouTube channel: https://www.youtube.com/user/Simplilearn?sub_confirmation=1
+
+📚Data Science Article: https://bit.ly/30cYbpI
+
+Download the Data Science career guide to explore and step into the exciting world of data, and follow the path towards your dream career: https://www.simplilearn.com/data-science-career-guide-pdf?utm_campaign=What-is-Data-Science-KxryzSO1Fjs&utm_medium=description&utm_source=youtube
+
+You can also go through the Slide here: https://goo.gl/3d2pNv
+
+Read the full article here: https://www.simplilearn.com/career-in-data-science-ultimate-guide-article?utm_campaign=What-is-Data-Science-KxryzSO1Fjs&utm_medium=Description&utm_source=youtube
+
+Watch more videos on Data Science: https://www.youtube.com/watch?v=0gf5iLTbiQM&list=PLEiEAq2VkUUIEQ7ENKU5Gv0HpRDtOphC6
+
+#DataScienceForBeginners #WhatIsDataScience #IntroductionToDataScience #DataScienceTutorial #DataScientist #DataScienceWithPython #DataScienceWithR #DataScienceCourse #DataScience #DataScientist #BusinessAnalytics #MachineLearning
+
+➡️ About Caltech Post Graduate Program In Data Science
+
+✅ Key Features
+- Simplilearn's JobAssist helps you get noticed by top hiring companies
+- Caltech PG program in Data Science completion certificate
+- Earn up to 14 CEUs from Caltech CTME
+- Masterclasses delivered by distinguished Caltech faculty and IBM experts
+- Caltech CTME Circle membership
+- Online convocation by Caltech CTME Program Director
+- IBM certificates for IBM courses
+- Access to hackathons and Ask Me Anything sessions from IBM
+- 25+ hands-on projects from the likes of Amazon, Walmart, Uber, and many more
+- Seamless access to integrated labs
+- Capstone projects in 3 domains
+- Simplilearn’s Career Assistance to help you get noticed by top hiring companies
+- 8X higher interaction in live online classes by industry experts
+
+✅ Skills Covered
+- Exploratory Data Analysis
+- Descriptive Statistics
+- Inferential Statistics
+- Model Building and Fine Tuning
+- Supervised and Unsupervised Learning
+- Ensemble Learning
+- Deep Learning
+- Data Visualization
+
+Learn More at: https://www.simplilearn.com/pgp-data-science-certification-bootcamp-program?utm_campaign=What-is-Data-Science-KxryzSO1Fjs&utm_medium=Description&utm_source=youtube
+
+🔥 Enroll for FREE Data Science Course & Get your Completion Certificate:   https://www.simplilearn.com/getting-started-data-science-with-python-skillup?utm_campaign=What-is-Data-Science-KxryzSO1Fjs&utm_medium=Description&utm_source=youtube
+
+Learn More at: https://www.simplilearn.com/pgp-data-science-certification-bootcamp-program?utm_campaign=What-is-Data-Science-KxryzSO1Fjs&utm_medium=Description&utm_source=youtube
+
+🔥🔥 Interested in Attending Live Classes? Call Us: IN - 18002127688 / US - +18445327688","{'default': {'url': 'https://i.ytimg.com/vi/KxryzSO1Fjs/default.jpg', 'width': 120, 'height': 90}, 'medium': {'url': 'https://i.ytimg.com/vi/KxryzSO1Fjs/mqdefault.jpg', 'width': 320, 'height': 180}, 'high': {'url': 'https://i.ytimg.com/vi/KxryzSO1Fjs/hqdefault.jpg', 'width': 480, 'height': 360}, 'standard': {'url': 'https://i.ytimg.com/vi/KxryzSO1Fjs/sddefault.jpg', 'width': 640, 'height': 480}, 'maxres': {'url': 'https://i.ytimg.com/vi/KxryzSO1Fjs/maxresdefault.jpg', 'width': 1280, 'height': 720}}",Simplilearn,"Data Science for beginners,Data Science with python,Data Science course,Data Science with R,Data Science tutorial for beginners,Data Science and big data analytics,Data Science and machine learning,Data Science career,data scientist career,Data Science applications,Data Science algorithms with examples,who is a data scientist,Data Science training,data science,data science introduction,what is data science,simplilearn data science,simplilearn",27,none,en,PT49M49S,2d,hd,false,False,{},rectangular,561165,7644,0,340,Data science
+mKSWAlvXSmw,2020-04-03T07:06:40Z,UCkw4JCwteGrDHIsyIIKo4tQ,Data Science Project - Covid-19 Data Analysis Project using Python | Python Training | Edureka,"** Python Certification Training: https://www.edureka.co/data-science-python-certification-course **
+This Edureka Live on Data Science Projects - 1 will help you understand how the processes in the data science life cycle can be used to derive insights from a given dataset. 
+Following topics will be discussed in this session:
+
+Data Science Life Cycle
+Projects To Take As A Beginner
+COVID-19 Italy Data Analysis
+
+Python Tutorial Playlist: https://goo.gl/WsBpKe
+Blog Series: http://bit.ly/2sqmP4s
+
+#PythonEdureka #Edureka #datascienceproject #pythonprojects #pythonprogramming #pythontutorial #PythonTraining 
+
+To subscribe to our channel and hit the bell icon to never miss an update from us in the future: https://goo.gl/6ohpTV 
+
+Instagram: https://www.instagram.com/edureka_learning/
+Facebook: https://www.facebook.com/edurekaIN/ 
+Twitter: https://twitter.com/edurekain 
+LinkedIn: https://www.linkedin.com/company/edureka 
+
+----------------------------------------------------------------------------------------------------------------------------------- 
+
+
+How it Works?
+1. This is a 5 Week Instructor-led Online Course,40 hours of assignment and 20 hours of project work
+2. We have a 24x7 One-on-One LIVE Technical Support to help you with any problems you might face or any clarifications you may require during the course.
+3. At the end of the training, you will be working on a real-time project for which we will provide you a Grade and a Verifiable Certificate!
+
+---------------------------------
+About the course 
+
+Python has been one of the premier, flexible, and powerful open-source language that is easy to learn, easy to use, and has powerful libraries for data manipulation and analysis. For over a decade, Python has been used in scientific computing and highly quantitative domains such as finance, oil and gas, physics, and signal processing. 
+
+Edureka's Python Certification Training not only focuses on the fundamentals of Python, Statistics and Machine Learning but also helps one gain expertise in applied Data Science at scale using Python. The training is a step by step guide to Python and Data Science with extensive hands-on. The course is packed with several activity problems and assignments and scenarios that help you gain practical experience in addressing predictive modeling problems that would either require Machine Learning using Python. Starting from basics of Statistics such as mean, median and mode to exploring features such as Data Analysis, Regression, Classification, Clustering, Naive Bayes, Cross-Validation, Label Encoding, Random Forests, Decision Trees and Support Vector Machines with a supporting example and exercise help you get into the weeds. 
+
+Furthermore, you will be taught of Reinforcement Learning which in turn is an important aspect of Artificial Intelligence. You will be able to train your machine based on real-life scenarios using Machine Learning Algorithms.
+
+Edureka’s Python course will also cover both basic and advanced concepts of Python like writing Python scripts, sequence and file operations in Python. You will use libraries like pandas, numpy, matplotlib, scikit, and master concepts like Python machine learning, scripts, and sequence.
+
+Why learn Python?
+
+It's continued to be a favorite option for data scientists who use it for building and using Machine learning applications and other scientific computations. Python cuts development time in half with its simple to read syntax and easy compilation feature. Debugging programs is a breeze in Python with its built-in debugger. 
+
+It runs on Windows, Linux/Unix, Mac OS and has been ported to Java and .NET virtual machines. Python is free to use, even for commercial products, because of its OSI-approved open source license.
+
+It has evolved as the most preferred Language for Data Analytics and the increasing search trends on python also indicates that it is the "" Next Big Thing "" and a must for Professionals in the Data Analytics domain.
+
+
+
+Who Should Go For This Course?
+
+
+
+Programmers, Developers, Technical Leads, Architects
+Developers aspiring to be a ‘Machine Learning Engineer'
+Analytics Managers who are leading a team of analysts
+Business Analysts who want to understand Machine Learning (ML) Techniques
+Information Architects who want to gain expertise in Predictive Analytics
+'Python' professionals who want to design automatic predictive models
+
+For more information, please write back to us at sales@edureka.in or call us at IND: 9606058406 / US: 18338555775","{'default': {'url': 'https://i.ytimg.com/vi/mKSWAlvXSmw/default.jpg', 'width': 120, 'height': 90}, 'medium': {'url': 'https://i.ytimg.com/vi/mKSWAlvXSmw/mqdefault.jpg', 'width': 320, 'height': 180}, 'high': {'url': 'https://i.ytimg.com/vi/mKSWAlvXSmw/hqdefault.jpg', 'width': 480, 'height': 360}, 'standard': {'url': 'https://i.ytimg.com/vi/mKSWAlvXSmw/sddefault.jpg', 'width': 640, 'height': 480}, 'maxres': {'url': 'https://i.ytimg.com/vi/mKSWAlvXSmw/maxresdefault.jpg', 'width': 1280, 'height': 720}}",edureka!,"data science,data science with python,python for data science,data science projects,data visualization,COVID-19 data,COVID-19 data analysis,data visualization in python,seaborn in python,data science life cycle,projects for beginners,beginner projects,data science projects for beginners,learn data science,data science use case,seaborn use case,python programming,python,Python basics,python for beginners,python tutorial,python edureka,edureka",27,none,,PT29M31S,2d,hd,false,True,{},rectangular,406306,6185,0,621,Data science
+eOGtCUeGf7k,2020-06-04T00:56:08Z,UCleAvwL0XCnvedDfxgUbuLw,Ayon Roy | Live session on Discovering #Deep_Learning | TechTable T20 career,"This Live session will give you insight into Discovering Deep Learning 
+
+AI/Ml/DL in simple words
+What is Deep Learning?
+Where deep Learning is Used?
+Key components of Deep Learning
+DL libraries
+Why DL is growing faster?
+Challenges in DL 
+Resources to learn DL
+
+
+join us on 
+https://techtable.co.in/whatsapp
+
+Here is the presentation which is used for the webinar
+https://docs.google.com/presentation/d/1Ph0Bx0MjZsEIe0PiUdGkTQJLzaR58GVqtVk71HaHgio/edit#slide=id.g76e22486b8_0_0
+
+Check his other talks and projects
+https://ayonroy.ml/index.html
+
+I hope you all will enjoy the session.
+See you at 5 pm IST on 3-06-2020
+
+https://www.linkedin.com/company/tech-table/
+https://www.instagram.com/official_techtable/","{'default': {'url': 'https://i.ytimg.com/vi/eOGtCUeGf7k/default.jpg', 'width': 120, 'height': 90}, 'medium': {'url': 'https://i.ytimg.com/vi/eOGtCUeGf7k/mqdefault.jpg', 'width': 320, 'height': 180}, 'high': {'url': 'https://i.ytimg.com/vi/eOGtCUeGf7k/hqdefault.jpg', 'width': 480, 'height': 360}, 'standard': {'url': 'https://i.ytimg.com/vi/eOGtCUeGf7k/sddefault.jpg', 'width': 640, 'height': 480}, 'maxres': {'url': 'https://i.ytimg.com/vi/eOGtCUeGf7k/maxresdefault.jpg', 'width': 1280, 'height': 720}}",Let us Lead,"TEDx,iitm,data science,techtable,deeplearning,DL,AI,ML,Machine learning,ayon roy",27,none,,PT1H22M45S,2d,sd,false,False,{},rectangular,2946,46,0,2,deep learning
+4-Bd5PxJMgw,2024-11-11T12:18:12Z,UCf8-nCOFdgRuX2OjBT89wtg,#gpus #fpgas #accelerators #ai #deep_learning #machine_learning,A lecture for operating systems course at the IT University of Copenhagen (ITU) on Hardware,"{'default': {'url': 'https://i.ytimg.com/vi/4-Bd5PxJMgw/default.jpg', 'width': 120, 'height': 90}, 'medium': {'url': 'https://i.ytimg.com/vi/4-Bd5PxJMgw/mqdefault.jpg', 'width': 320, 'height': 180}, 'high': {'url': 'https://i.ytimg.com/vi/4-Bd5PxJMgw/hqdefault.jpg', 'width': 480, 'height': 360}, 'standard': {'url': 'https://i.ytimg.com/vi/4-Bd5PxJMgw/sddefault.jpg', 'width': 640, 'height': 480}, 'maxres': {'url': 'https://i.ytimg.com/vi/4-Bd5PxJMgw/maxresdefault.jpg', 'width': 1280, 'height': 720}}",Ehsan Yousefzadeh-Asl-Miandoab,"accelerator,fpga,cpu,gpu,computer architecture,ai,machine learning,deep learning,systolic array,tpu,cerebras,groq",27,none,en-US,PT51M20S,2d,hd,false,False,{},rectangular,70,1,0,0,deep learning
+-aIRqNnUvEg,2011-10-05T08:44:37Z,UC640y4UvDAlya_WOj5U4pfA,Mod-01 Lec-01 GRAMMARS AND NATURAL LANGUAGE PROCESSING,"Theory of Automata, Formal Languages and Computation by Prof.Kamala Krithivasan,Department of Computer Science and Engineering,IIT Madras. For more details on NPTEL visit http://nptel.iitm.ac.in","{'default': {'url': 'https://i.ytimg.com/vi/-aIRqNnUvEg/default.jpg', 'width': 120, 'height': 90}, 'medium': {'url': 'https://i.ytimg.com/vi/-aIRqNnUvEg/mqdefault.jpg', 'width': 320, 'height': 180}, 'high': {'url': 'https://i.ytimg.com/vi/-aIRqNnUvEg/hqdefault.jpg', 'width': 480, 'height': 360}, 'standard': {'url': 'https://i.ytimg.com/vi/-aIRqNnUvEg/sddefault.jpg', 'width': 640, 'height': 480}}",nptelhrd,"GRAMMARS,AND,NATURAL,LANGUAGE,PROCESSING",27,none,,PT53M26S,2d,sd,true,False,{},rectangular,382633,1684,0,137,natural language processing
+9jvuleVQWyE,2023-02-27T14:30:08Z,UC1R06ChTZ8Ps9opnBftaPLg,🔥  NATURAL LANGUAGE PROCESSING Class 10 in 60 Mins | ONE SHOT  Code 417 | CBSE 2024-25,"🔥 NLP  IN 60 MINS ONE SHOT | AI UNIT 6 | CLASS 10 CODE 417 | CBSE 2023
+
+Welcome to this exciting ONE SHOT class on Natural Language Processing (NLP) for CBSE Class 10 students for AI code 417 Board Exam! In this 60-minute session, we'll cover everything you need to know about NLP in a concise and easy-to-understand manner.
+
+#ArtificialIntelligence #syllabus2023  #ai #unit7AI #ClassIX #ClassX #CBSE #aiforkids #nlp 
+
+======================
+
+Session Details:
+✅ Class: 10
+✅ Subject: Artificial Intelligence
+✅ Instructor: Lalit Kumar
+✅ Session Type: Video Lecture
+✅ Series Name: AI Boards 2023
+✅ Topic Name:  NLP IN 60 MINS ONE SHOT
+✅ Topics to be Covered:  Natural Language, etc 
+
+======================
+
+Session Downloads:
+
+🔵Natural Language Processing PDF Revision Notes: https://aiforkids.in/notes/nlp-class-10
+🔵Natural Language Processing PDF Question Bank:  https://aiforkids.in/practice/nlp/
+🔵Natural Language Processing Full Question Bank: https://aiforkids.in/practice/nlp/
+🔵Natural Language Processing Full Notes: https://aiforkids.in/class-10/nlp/
+🔵Natural Language Processing Community Questions: https://aiforkids.in/qa/tag/nlp
+
+======================
+
+CLASS 10 BOARDS 2023
+
+❇️ Class 10 Board Exam Playlist:  : https://youtube.com/playlist?list=PLO7HHXt7m9Gzu8vAO6K9MWRXLkM4pY6Lc
+❇️ Project Cycle Lecture Video  : https://www.youtube.com/playlist?list=PLO7HHXt7m9Gz-PVdCbZLxvgzS682XBVJ5
+❇️ Project Cycle Practice Video : https://www.youtube.com/watch?v=6B6KmjjefGI&list=PLO7HHXt7m9Gz-PVdCbZLxvgzS682XBVJ5&index=5
+❇️ Evaluation Lecture Video : https://youtu.be/IB-mqjvvPAI
+❇️ NLP Lecture Video : https://youtu.be/9jvuleVQWyE
+
+======================
+
+About Us:- 
+
+Aiforkids is an attempt by the developers to spread the seed of learning in every child and make them futuristic kids.
+
+Team:
+▶️ Lalit Kumar (Lecture / Video Editing)  - https://www.instagram.com/lalitkofficial/
+▶️ Rohit Yadav (Notes and Question Bank)
+▶️ Taniya ( Graphics Assist )
+
+Our sectors:
+
+🔹Website - https://aiforkids.in
+🔹Discord - https://discord.gg/VQ5CxzTAqf
+🔹Twitter - https://twitter.com/aiforkids_in
+🔹Reddit- https://reddit.com/c/aiforkids_in
+🔹QnA Aiforkids -  https://aiforkids.in/qa
+🔹Contact - https://aiforkids.in/contact
+🔹Curriculum - https://aiforkids.in/cbse-ai
+🔹Official Mail - care@aiforkids.in
+______________________________________________________________
+
+Time Stamps
+
+00:00 Intro 
+00:31 Intro to NLP
+01:34 AI Domains
+02:06 What is NLP
+02:38 Applications of NLP
+03:16 Automatic Summarization
+04:08 Summarization in social media 
+04:44 Sentimental Analysis
+
+06:17 Results of Sentimental Analysis
+07:01 Text Classification
+08:17 Virtua Assisstants 
+08:24 Virtual Assisstants Examples
+09:28 Revisiting Project Cycle
+09:38 Mind map for Project Cycle
+09:42 Problem scoping 
+10:32 Problem Statement Template 
+11:36 Data Acquisition 
+11:26 Data Exploration 
+12:56 Modelling 
+13:37 Evaluation 
+14:02 Evaluation graph 
+14:08 Evaluation Degree 
+15:42 perfect,Over,Under-Fitting
+16:23 Underfitting 
+16:56 Perfect fit 
+17:29 Under fitting 
+18:25 Summary 
+19:22 Chatbots 
+19:56 Types of Chatbots(Script VS Smart )
+22:02 Human vs Computer Language 
+23:46 Erroes in Human language 
+24:13 Arrangament of words and meanings 
+25:00 Syntax vs Symantics 
+26:53 Multiple meanings of the words 
+28:38 perfect syntax, no meaning
+29:15 Data Processing
+29:40 Data preocessing capsule 
+30:10 Text Normalisation 
+31:20 Sentence Segmentation 
+32:00 Tokenisation 
+32:48 Tricky questions on Tokens 
+33:16 Stopwords 
+33:55 Stop word Removal 
+34:11 Jaruri baat 
+34:45 Converting text into common case 
+35:22 Stemming and Lemmatisation 
+36:14 Jaruri baat (stem & lemm)
+36:37 Ninja Technique 
+37:54 Bag of Words (BOI)
+39:51 Solving Bag of Words 
+44:19 Question 
+44:51 4M Question 
+45:39 TFIDF
+46:52 TF
+48:12 DF
+51:01 IDF 
+54:08 Recap 
+56:52 Applications of TFIDF 
+57:22 THANK YOU EVERYONE!!!!!!!","{'default': {'url': 'https://i.ytimg.com/vi/9jvuleVQWyE/default.jpg', 'width': 120, 'height': 90}, 'medium': {'url': 'https://i.ytimg.com/vi/9jvuleVQWyE/mqdefault.jpg', 'width': 320, 'height': 180}, 'high': {'url': 'https://i.ytimg.com/vi/9jvuleVQWyE/hqdefault.jpg', 'width': 480, 'height': 360}, 'standard': {'url': 'https://i.ytimg.com/vi/9jvuleVQWyE/sddefault.jpg', 'width': 640, 'height': 480}, 'maxres': {'url': 'https://i.ytimg.com/vi/9jvuleVQWyE/maxresdefault.jpg', 'width': 1280, 'height': 720}}",Aiforkids,"ai cbse,natural language processing,artificial intelligence,class 10 code 417,nlp class 10,nlp in artificial intelligence,natural language processing class 10,nlp one shot class 10,natural language processing in artificial intelligence,cbse boards 2023,aiforkids nlp,applications of nlp class 10,applications of nlp,nlp data processing,data processing nlp,nlp class 10 revision,nlp class 10 one shot,aiforkids class 10,nlp,artificial intelligence class 10 cbse",27,none,en-US,PT59M55S,2d,hd,false,True,{},rectangular,222331,7188,0,586,natural language processing
+8S3qHHUKqYk,2016-03-27T17:34:00Z,UCMMXT4YU_IoUTEoRAlX5SGA,Introduction to Natural Language Processing - Cambridge Data Science Bootcamp,"Talk by Ekaterina Kochmar, University of Cambridge, at the Cambridge Coding Academy Data Science Bootcamp: https://cambridgecoding.com/datascience-bootcamp","{'default': {'url': 'https://i.ytimg.com/vi/8S3qHHUKqYk/default.jpg', 'width': 120, 'height': 90}, 'medium': {'url': 'https://i.ytimg.com/vi/8S3qHHUKqYk/mqdefault.jpg', 'width': 320, 'height': 180}, 'high': {'url': 'https://i.ytimg.com/vi/8S3qHHUKqYk/hqdefault.jpg', 'width': 480, 'height': 360}, 'standard': {'url': 'https://i.ytimg.com/vi/8S3qHHUKqYk/sddefault.jpg', 'width': 640, 'height': 480}, 'maxres': {'url': 'https://i.ytimg.com/vi/8S3qHHUKqYk/maxresdefault.jpg', 'width': 1280, 'height': 720}}",Cambridge Coding Academy,"Natural Language Processing,Machine Learning,Data Science,Deep Learning,Cambridge",27,none,,PT22M23S,2d,hd,false,False,{},rectangular,207270,2427,0,0,natural language processing
+bDPULOFFlaI,2008-10-16T13:35:30Z,UC640y4UvDAlya_WOj5U4pfA,Lecture - 39 Natural Language Processing - I,"Lecture Series on Artificial Intelligence by Prof.Sudeshna Sarkar and Prof.Anupam Basu, Department of Computer Science and Engineering,I.I.T, Kharagpur . For more details on NPTEL visit http://nptel.iitm.ac.in.","{'default': {'url': 'https://i.ytimg.com/vi/bDPULOFFlaI/default.jpg', 'width': 120, 'height': 90}, 'medium': {'url': 'https://i.ytimg.com/vi/bDPULOFFlaI/mqdefault.jpg', 'width': 320, 'height': 180}, 'high': {'url': 'https://i.ytimg.com/vi/bDPULOFFlaI/hqdefault.jpg', 'width': 480, 'height': 360}}",nptelhrd,"Natural,Language,Processing",27,none,,PT57M29S,2d,sd,true,False,{},rectangular,113412,358,0,29,natural language processing

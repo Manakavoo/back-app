@@ -1,0 +1,106 @@
+Home Url: "http://127.0.0.1:8000"
+
+
+Endpoint : "http://127.0.0.1:8000/"
+Method : Get
+Request: {}
+Response:
+{
+    "message": "Welcome message"
+}
+
+
+Register
+Endpoint : "http://127.0.0.1:8000/api/auth/register/"
+Method : Post
+Request:
+{
+  "name": "Siva Balaji",
+  "email": "sivabalaji@gmail.com",
+  "password": "password123"
+}
+Response:
+{
+    "access_token": " token",
+    "token_type": "bearer"
+}
+
+
+Login
+Endpoint : "http://127.0.0.1:8000/api/auth/login"
+Method : Post
+Request:
+{
+  "email": "sivabalaji@gmail.com",
+  "password": "password123"
+}
+Response:
+{
+    "access_token": "token",
+    "token_type": "bearer"
+}
+
+
+Get User Info
+Endpoint : "http://127.0.0.1:8000/api/auth/me"
+Method : Post
+Header:
+[Authorization : "bearer <our token>"]
+Request:
+{}
+Response:
+{
+    "id": "2",
+    "name": "username",
+    "email": "username email"
+}
+
+
+Logout
+Endpoint : "http://127.0.0.1:8000/api/auth/logout"
+Method : Post
+Request:
+{}
+Response:
+{
+    "success": true
+}
+
+
+Chat with AI Tutor
+Endpoint : "http://127.0.0.1:8000/api/tutor/chat"
+Method : Post
+Request:
+{
+  "message": "Hello, AI Tutor!",
+  "history": [],
+  "videoContext": {
+    "id": "123",
+    "title": "Sample Video",
+    "description": "This is a sample video."
+  }
+}
+Response:
+{
+    "response": "Response message",
+    "conversationId": "1"
+}
+
+
+Get Conversations
+Endpoint : "http://127.0.0.1:8000/api/tutor/conversations"
+Method : Get
+Request:
+{}
+Response:
+{
+    "conversations": [
+        {
+            "id": "1",
+            "title": "Conversation 1",
+            "updatedAt": "2025-03-22T09:43:47Z"
+        }
+    ]
+}
+
+
